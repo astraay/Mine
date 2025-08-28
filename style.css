@@ -1,0 +1,96 @@
+:root{
+  --blue:#0d6efd;
+  --panel-bg:rgba(255,255,255,0.12);
+  --panel-border:rgba(255,255,255,0.2);
+  --nav-bg:rgba(255,255,255,0.15);
+}
+/* --blue: is a variable.
+Root applies to everyting */
+html,body{ height:100%; 
+}
+
+body{
+  background: var(--blue);
+  color:#fff;
+  font-family:'Roboto', sans-serif; /* matches Google Font */
+  margin:0;
+}
+
+/* Navbar */
+.navbar{
+  background: var(--nav-bg);
+}
+
+/* Headings use second font */
+h1,h3,.navbar-brand{
+  font-family:'Lora', serif;
+}
+
+/* Wrapper for the top row */
+.wrap{ 
+  min-height:30vh; 
+  padding-top:1rem; 
+  padding-bottom:-5rem;  /* a bit more room under the hero row */
+}
+
+/* Panels */
+.panel{
+  background: var(--panel-bg);
+  border:1px solid var(--panel-border);
+  border-radius:.5rem;
+  padding:1rem;
+}
+
+.soft-shadow{
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+/* Carousel images: keep them neat */
+.carousel-item img{
+  height: 320px;        /* simple beginner fixed height */
+  object-fit: cover;    /* crop nicely if aspect ratio differs */
+  display:block;
+}
+
+/* Buttons */
+.btn-light{ 
+  font-weight:700; 
+}
+
+/* Extra sections spacing so page scrolls a bit */
+.section{
+  padding: 1.5rem 0;
+}
+
+/* Round section images a bit */
+img.img-fluid{
+  border-radius:.5rem;
+}
+
+/* Footer (white background, black text) */
+footer{
+  background:#fff;
+  color:#000;
+}
+
+/* Small tweak for very small screens */
+@media (max-width: 575.98px){
+  .carousel-item img{ height: 260px; }
+}
+body {
+  background: #0d6efd !important;
+}
+img:hover {
+  outline: 4px solid #0d6efd;      /* blue border on hover */
+  filter: brightness(1.2);         /* slightly brighter */
+  transition: outline 0.2s, filter 0.15s;
+}
+p:hover, h1:hover, h3:hover {
+  color: #ffe066;                  /* yellow text on hover */
+
+  transition: color 0.2s, background 0.2s;
+}
+small:hover{
+  color: #00ccff;                  /* yellow text on hover */
+  transition: color 0.2s, background 0.2s;
+}
